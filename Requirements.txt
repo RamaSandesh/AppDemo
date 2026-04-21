@@ -1,0 +1,6 @@
+langgraph
+langchain
+langchain-google-vertexai
+python-dotenv
+jupyter
+ipykernel
